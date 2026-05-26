@@ -10,6 +10,8 @@ This project implements an AES-based encryption module using Verilog HDL and sim
 - Behavioral simulation in Vivado
 - Waveform and console output verification
 
+  <img width="334" height="161" alt="AES_working_flowchart" src="https://github.com/user-attachments/assets/cebdec39-d4c5-4f86-b481-add6fced534e" />
+
 ## Tools Used
 - Verilog HDL
 - Xilinx Vivado
@@ -26,4 +28,4 @@ The design was verified using Vivado behavioral simulation and waveform analysis
 - Embedded security
 - Cryptographic hardware design
   
-<img width="334" height="161" alt="AES_working_flowchart" src="https://github.com/user-attachments/assets/cebdec39-d4c5-4f86-b481-add6fced534e" />
+
